@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms string_theory_vibration_reentrancy_blocked
+#print axioms string_theory_vibration_underpaid_rejected
+#print axioms string_theory_vibration_zero_owner_rejected
+#print axioms string_theory_vibration_mint_preserves_cap
+#print axioms string_theory_vibration_mint_conserves_supply_diff
+end LeanVerify

@@ -1,12 +1,9 @@
+-- Grounded in string-theory-vibration (contracts/QmoosaLaunchpadToken.sol, contracts/core/BaseDappContract.sol, contracts/interfaces/IBaseDapp.sol, test/BaseDappContract.t.sol)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def string_theory_vibrationUnitCostWei : Nat := 100000
+def string_theory_vibrationMaxCap : Nat := 10000
+def string_theory_vibrationDecimals : Nat := 18
+inductive StringTheoryVibrationErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
